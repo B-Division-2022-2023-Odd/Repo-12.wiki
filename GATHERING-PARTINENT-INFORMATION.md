@@ -46,5 +46,13 @@
 
 ![image](https://user-images.githubusercontent.com/119520495/208985031-03764878-8086-4941-853c-864dce09acbb.png)
 
+**STEPPER MOTOR**
+
+![image](https://user-images.githubusercontent.com/119520495/208985509-ddd8c9ec-28c1-494c-8835-8a73d738278d.png)
+
+**SERVO METER**
+
+![image](https://user-images.githubusercontent.com/119520495/208985694-d45fa7c8-c62a-4e0a-b2b3-a0d044bcd4fa.png)
+
 
 
