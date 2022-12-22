@@ -12,7 +12,7 @@
 |S.NO|NAME|LINK 1|LINK 2|
 |----|----|------|------|
 |1|ACHAL|https://www.youtube.com/watch?v=2nxTfGiUNCk|https://www.youtube.com/watch?v=rhWaHSUVGco|
-|2|ABDULLA|https://www.youtube.com/watch?v=gGlLr4Ftdfc|http://researchgate.net/|
+|2|ABDULLA|https://www.youtube.com/watch?v=gGlLr4Ftdfc|https://youtu.be/2nxTfGiUNCk
 |3|PADMAJA|https://youtu.be/zReRAqZ88Bs|https://youtu.be/usNkBSH90uY|
 |4|ABHISHEK|https://youtu.be/kuKMYj1msRU|http://create.arduino.cc/|
 
