@@ -12,8 +12,8 @@
 |S.NO|NAME|LINK 1|LINK 2|
 |----|----|------|------|
 |1|ACHAL|https://www.youtube.com/watch?v=2nxTfGiUNCk|https://www.youtube.com/watch?v=rhWaHSUVGco|
-|2|ABDULLA|http://www.instructables.com/|http://researchgate.net/|
-|3|PADMAJA|https://www.youtube.com/watch?v=usNkBSH90uY|https://youtu.be/usNkBSH90uY|
+|2|ABDULLA|https://www.youtube.com/watch?v=gGlLr4Ftdfc|http://researchgate.net/|
+|3|PADMAJA|https://youtu.be/zReRAqZ88Bs|https://youtu.be/usNkBSH90uY|
 |4|ABHISHEK|https://youtu.be/kuKMYj1msRU|http://create.arduino.cc/|
 
 **THE THINGS REQUIRED TO MAKE MACHINE**
@@ -21,9 +21,7 @@
 
 ![image](https://user-images.githubusercontent.com/119520495/207055352-c942f0ac-25ea-4882-97b9-cf1a18721fac.png)
 
-**#THESE FLIPBOARDS ARE USED TO FOLD SHIRTS.**
-
-**ADAPTER**
+**#THESE FLIPBOARDS ARE USED TO FOLD THE CLOTH
 
 ![image](https://user-images.githubusercontent.com/119520495/208984688-9887c7a2-ee13-4de0-b8ca-ed76389880e9.png)
 
