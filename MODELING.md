@@ -12,7 +12,7 @@
 |2.|Flip board|Acrylic Sheet|Thickness-2mm (17.5x17.5x30)cm | 1 |
 |3.|Flip board|Acrylic Sheet|Thickness-2mm (17.5x17.5x30)cm | 1 |
 |4.|L clamps|-|1 inch|-|
-|5.|Hinges|-|1.5inches|4|
+|5.|Hinges|-|1.5inches||
 |6.|Microcontroller|-|ARDUINO ATMEGA2560|1|
 |7.|Nuts and washers|-|   |   |
 |8.|Sensor|-|IR sensor|1|
