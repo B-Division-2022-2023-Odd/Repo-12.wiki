@@ -5,6 +5,10 @@
 ## 3D- Model
 ![image](https://user-images.githubusercontent.com/119497690/212637965-f192decd-1c39-42f6-a47d-ffb312d1b806.png)
 
+## Circuit Diagram
+![image](https://user-images.githubusercontent.com/119497690/212979802-afea0733-b9ae-497b-b1da-d6e7c7ec5d38.png)
+
+
 ## Bill of Materials 
 |Sl.no.|Part name|Material used|Description|Quantity|
 |-----|-----|------|------|------|
