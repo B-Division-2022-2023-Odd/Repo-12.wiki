@@ -4,6 +4,8 @@
 
 ## 3D- Model
 ![image](https://user-images.githubusercontent.com/119497690/212637965-f192decd-1c39-42f6-a47d-ffb312d1b806.png)
+![image](https://user-images.githubusercontent.com/119497690/215667303-8d2e41c9-8090-4e6f-820f-832aaa226d2a.png)
+
 
 ## Circuit Diagram For Folding unit
 ![image](https://user-images.githubusercontent.com/119497690/212979802-afea0733-b9ae-497b-b1da-d6e7c7ec5d38.png)
